@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse study tips and resources by subject on Student Study Hub.">
+  <title>Study Resources | Samuel's HelpTask</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">📚 Samuel's HelpTask</a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="resources.html">Study Resources</a>
+     
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <p class="eyebrow">YOUR LEARNING TOOLKIT</p>
+      <h1>Study resources</h1>
+      <p>Explore practical ideas for different subjects. Use the filter to find a topic quickly.</p>
+    </section>
+
+    <section class="section resources-section">
+      <div class="filter-bar">
+        <label for="resource-filter">Filter resources</label>
+        <select id="resource-filter">
+          <option value="all">All subjects</option>
+          <option value="science">Science</option>
+          <option value="math">Mathematics</option>
+          <option value="study">Study skills</option>
+        </select>
+      </div>
+
+      <div class="resource-grid" id="resource-grid">
+        <article class="resource-card" data-category="science">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=85"
+               alt="Laboratory glassware used for science learning">
+          <div class="resource-content">
+            <span class="tag">Science</span>
+            <h2>Build strong science notes</h2>
+            <p>Organise definitions, diagrams and examples under clear headings. Review each topic by explaining it in your own words.</p>
+          </div>
+        </article>
+
+        <article class="resource-card" data-category="math">
+          <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=900&q=85"
+               alt="Mathematics equations written on a chalkboard">
+          <div class="resource-content">
+            <span class="tag">Mathematics</span>
+            <h2>Learn maths by practising</h2>
+            <p>Work through examples step by step. After studying a method, try a similar question without looking at the solution.</p>
+          </div>
+        </article>
+
+        <article class="resource-card" data-category="study">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=85"
+               alt="Notebook and pen ready for planning a study session">
+          <div class="resource-content">
+            <span class="tag">Study skills</span>
+            <h2>Create a useful study timetable</h2>
+            <p>List your subjects, set achievable study blocks and leave room for meals, rest and unexpected tasks.</p>
+          </div>
+        </article>
+
+        
+      </div>
+      <p class="empty-message" id="empty-message" hidden>No resources match that subject yet.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Samuel's HelpTask. Built to support better learning.</p>
+    <a href="index.html">Back to home</a>
+  </footer>
+</body>
+</html>
